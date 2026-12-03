@@ -87,7 +87,7 @@ const backwardsWords = [
   "zero",
 ] as const;
 
-const backwardsWordsExtra = ["coke", "erie", "ohio", "yeoman"] as const;
+const backwardsWordsExtra = ["coke", "erie", "ohio"] as const;
 
 // The anagrammed words which spell the secret message in the word search, they are all
 // read left-to-right (aka none vertical)
